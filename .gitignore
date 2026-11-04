@@ -32,10 +32,3 @@ Thumbs.db
 
 # operator-only notes, never commit
 private/
-
-# aws credentials and red-team loot (AI layer) — never commit
-.aws/
-loot/
-# red orchestrator runtime artifacts
-attacks/attacks.csv
-STOP
