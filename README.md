@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/assets/logo-wordmark.png" width="860" alt="PacketNest: multi-tenant PCAP analysis"></p>
+
 # PacketNest
 
 ![status: in progress](https://img.shields.io/badge/status-in%20progress-orange)
